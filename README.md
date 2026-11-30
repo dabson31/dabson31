@@ -2,7 +2,8 @@
 
 ## About Me
 
-I usually try
+I try sometimes
+
 
 ## Tech Stack
 
