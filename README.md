@@ -2,7 +2,7 @@
 
 ## About Me
 
-I try sometimes 😝
+I usually try
 
 ## Tech Stack
 
@@ -29,6 +29,11 @@ I try sometimes 😝
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### Computer Science
+
+![DSA](https://img.shields.io/badge/DSA-Problem_Solving-FF6F00?style=for-the-badge&logo=leetcode&logoColor=white)
+![Algorithms](https://img.shields.io/badge/Algorithms-Complexity_Analysis-4B8BBE?style=for-the-badge)
 
 ### APIs
 
